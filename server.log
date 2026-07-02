@@ -1,0 +1,164 @@
+🚀 Hermes GUI 服务器已启动
+📡 本地访问: http://127.0.0.1:3001
+🌐 外部访问: http://47.85.13.35:3001
+🔐 API 状态: http://47.85.13.35:3001/api/status
+
+⚠️ 重要提醒:
+1. 默认页面显示为演示模式
+2. 如需完整功能，请完成 npm install 和 npm run build
+3. 防火墙可能阻止端口访问，请检查阿里云安全组设置
+[2026-04-19T04:35:49.696Z] GET /
+[2026-04-19T04:35:50.424Z] GET /api/status
+[2026-04-19T04:35:51.157Z] GET /dashboard
+[2026-04-19T04:35:52.402Z] GET /
+[2026-04-19T04:35:53.633Z] GET /api/status
+[2026-04-19T04:35:54.863Z] GET /dashboard
+[2026-04-19T04:36:16.406Z] GET /dashboard
+[2026-04-19T04:36:54.878Z] GET /
+[2026-04-19T04:37:02.081Z] GET /dashboard
+[2026-04-19T04:37:23.679Z] GET /dashboard
+[2026-04-19T04:37:28.844Z] GET /
+[2026-04-19T04:37:54.862Z] GET /dashboard
+[2026-04-19T04:56:19.644Z] GET /dashboard
+[2026-04-19T04:56:22.832Z] GET /
+[2026-04-19T04:56:26.414Z] GET /dashboard
+[2026-04-19T04:56:53.587Z] GET /dashboard
+正在关闭服务器...
+服务器已关闭
+/home/admin/hermes-gui/improved-server.js:1197
+              ${username === 'admin' ? \`
+                                       ^
+
+SyntaxError: Invalid or unexpected token
+    at wrapSafe (node:internal/modules/cjs/loader:1743:18)
+    at Module._compile (node:internal/modules/cjs/loader:1786:20)
+    at Object..js (node:internal/modules/cjs/loader:1943:10)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.14.0
+🚀 Hermes GUI v1.1.0 已启动
+📡 本地访问: http://127.0.0.1:3001
+🌐 外部访问: http://47.85.13.35:3001
+🔐 登录地址: http://47.85.13.35:3001/login
+📊 API 状态: http://47.85.13.35:3001/api/status
+
+🆕 新功能:
+1. 完整的登录认证系统
+2. 会话管理页面（真实的会话数据）
+3. 模型管理页面（完整的模型信息）
+4. 系统设置页面（详细的配置选项）
+5. 真实的在线用户统计（基于实际会话）
+
+👤 测试账户:
+   管理员: admin / admin123
+   普通用户: user / user123
+[2026-04-19T05:14:12.991Z] GET /api/status
+(node:787046) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-04-19T05:15:00.068Z] GET /dashboard
+[2026-04-19T05:15:00.295Z] GET /login
+[2026-04-19T05:15:09.542Z] POST /api/login
+[2026-04-19T05:15:09.818Z] GET /dashboard
+[2026-04-19T05:15:12.995Z] GET /sessions
+[2026-04-19T05:15:33.725Z] POST /api/login
+[2026-04-19T05:15:45.329Z] POST /api/login
+[2026-04-19T05:15:45.336Z] GET /api/sessions
+[2026-04-19T05:15:55.188Z] POST /api/login
+[2026-04-19T05:15:55.195Z] GET /api/stats
+[2026-04-19T05:16:02.430Z] POST /api/login
+[2026-04-19T05:16:12.840Z] GET /sessions
+[2026-04-19T05:16:16.126Z] GET /models
+[2026-04-19T05:16:26.404Z] GET /settings
+[2026-04-19T05:17:30.045Z] GET /dashboard
+[2026-04-19T05:17:32.362Z] GET /sessions
+[2026-04-19T05:17:57.733Z] GET /
+[2026-04-19T05:17:57.962Z] GET /dashboard
+[2026-04-19T05:18:08.789Z] POST /api/logout
+[2026-04-19T05:18:09.051Z] GET /login
+[2026-04-19T05:18:12.653Z] GET /login
+[2026-04-19T05:18:13.206Z] GET /login
+[2026-04-19T05:18:13.798Z] GET /login
+[2026-04-19T05:18:17.104Z] POST /api/login
+[2026-04-19T05:18:17.359Z] GET /dashboard
+🚀 Hermes GUI v1.1.0 已启动
+📡 本地访问: http://127.0.0.1:3001
+🌐 外部访问: http://47.85.13.35:3001
+🔐 登录地址: http://47.85.13.35:3001/login
+📊 API 状态: http://47.85.13.35:3001/api/status
+
+🆕 新功能:
+1. 完整的登录认证系统
+2. 会话管理页面（真实的会话数据）
+3. 模型管理页面（完整的模型信息）
+4. 系统设置页面（详细的配置选项）
+5. 真实的在线用户统计（基于实际会话）
+
+👤 测试账户:
+   管理员: admin / admin123
+   普通用户: user / user123
+[2026-04-19T05:20:24.822Z] GET /login
+(node:797296) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-04-19T05:23:00.905Z] GET /dashboard
+[2026-04-19T05:23:01.805Z] GET /login
+[2026-04-19T05:23:13.860Z] POST /api/login
+[2026-04-19T05:23:14.113Z] GET /dashboard
+[2026-04-19T05:23:25.241Z] GET /sessions
+[2026-04-19T05:26:25.120Z] GET /models
+[2026-04-19T05:26:46.861Z] GET /models
+[2026-04-19T05:28:45.429Z] GET /models
+[2026-04-19T05:28:58.958Z] GET /dashboard
+[2026-04-19T05:29:03.323Z] GET /sessions
+[2026-04-19T05:29:08.681Z] GET /models
+[2026-04-19T05:29:09.689Z] GET /settings
+[2026-04-19T05:29:11.903Z] GET /sessions
+[2026-04-19T05:31:37.426Z] GET /api/sessions
+[2026-04-19T05:39:29.432Z] GET /sessions
+[2026-04-19T05:39:35.851Z] GET /dashboard
+[2026-04-19T05:40:28.290Z] GET /sessions
+[2026-04-19T05:44:01.933Z] GET /sessions
+[2026-04-19T05:44:05.112Z] GET /dashboard
+[2026-04-19T05:44:10.003Z] GET /sessions
+[2026-04-19T05:44:15.147Z] GET /models
+[2026-04-19T05:44:26.390Z] GET /models
+[2026-04-19T06:27:16.890Z] GET /
+[2026-04-19T06:27:17.747Z] GET /login
+[2026-04-19T06:27:25.725Z] POST /api/login
+[2026-04-19T06:27:25.968Z] GET /dashboard
+[2026-04-19T06:27:30.316Z] GET /sessions
+[2026-04-19T06:27:35.254Z] GET /models
+[2026-04-19T06:27:38.587Z] GET /settings
+[2026-04-19T06:27:53.310Z] GET /sessions
+[2026-04-19T06:29:38.413Z] GET /dashboard
+[2026-04-19T07:09:49.474Z] GET /
+[2026-04-19T07:09:49.705Z] GET /login
+[2026-04-19T07:09:53.083Z] GET /favicon.ico
+[2026-04-19T07:10:03.298Z] POST /api/login
+[2026-04-19T07:10:03.530Z] GET /dashboard
+[2026-04-19T07:10:10.304Z] GET /sessions
+[2026-04-19T07:10:13.837Z] GET /models
+[2026-04-19T07:10:24.253Z] GET /models
+[2026-04-19T07:10:27.148Z] GET /settings
+[2026-04-19T07:10:29.052Z] GET /dashboard
+[2026-04-19T10:38:22.525Z] GET /
+[2026-04-19T10:38:22.839Z] GET /login
+[2026-04-19T10:38:23.353Z] GET /favicon.ico
+[2026-04-19T10:38:33.140Z] POST /api/login
+[2026-04-19T10:38:33.509Z] GET /dashboard
+[2026-04-19T10:38:39.818Z] GET /dashboard
+[2026-04-19T10:38:41.318Z] GET /dashboard
+[2026-04-19T10:38:47.940Z] GET /sessions
+[2026-04-19T10:41:02.357Z] GET /models
+[2026-04-19T10:41:05.636Z] GET /sessions
+[2026-04-19T10:41:06.813Z] GET /dashboard
+[2026-04-19T10:53:42.340Z] POST /
+[2026-04-19T10:53:42.570Z] GET /login
+[2026-04-19T10:57:00.948Z] GET /dashboard
+[2026-04-19T11:42:32.388Z] GET /dashboard
+[2026-04-19T11:42:32.625Z] GET /login
+[2026-04-19T11:42:42.133Z] POST /api/login
+[2026-04-19T11:42:42.382Z] GET /dashboard

@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes GUI Management Interface
+After=network.target
+
+[Service]
+Type=simple
+User=admin
+WorkingDirectory=/home/admin/hermes-gui
+ExecStart=/usr/bin/node simple-server.js
+Restart=always
+RestartSec=10
+Environment=PATH=/usr/bin:/usr/local/bin
+
+[Install]
+WantedBy=multi-user.target
